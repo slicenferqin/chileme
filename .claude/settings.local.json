@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(npm install)",
+      "Bash(npm install:*)",
+      "Bash(git init:*)",
+      "Bash(git remote add:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nfeat: 初始化项目，完成产品规划和技术设计\n\n- 初始化 React + TypeScript + Vite 项目\n- 添加 Tailwind CSS、Zustand、React Router 等依赖\n- 编写产品需求文档 \\(PRD\\)\n- 编写技术设计文档\n- 定义数据类型和状态管理结构\n- 添加餐食数据\n\nMVP 核心功能规划：\n- 转盘随机推荐\n- 美食打卡\n- 打卡信息流\n- 热门排行榜\n\nCo-Authored-By: Claude Opus 4.5 <noreply@anthropic.com>\nEOF\n\\)\")"
+    ]
+  }
+}
